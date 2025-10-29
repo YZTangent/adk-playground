@@ -1,0 +1,5 @@
+.venv
+*.env
+./marketing_agent/.env
+
+*__pycache__*
