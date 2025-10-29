@@ -1,8 +1,8 @@
 curl -X POST \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
   -H "Content-Type: application/json" \
-  -H "X-Goog-User-Project: PROJECT_ID" \
-  "https://discoveryengine.googleapis.com/v1alpha/projects/PROJECT_ID/locations/global/collections/default_collection/engines/GEMINI_ENTERPRISE_APP/assistants/default_assistant/agents" \
+  -H "X-Goog-User-Project: p-dev-gcp-syd-agentthon-s2gw-5" \
+  "https://discoveryengine.googleapis.com/v1alpha/projects/p-dev-gcp-syd-agentthon-s2gw-5/locations/global/collections/default_collection/engines/GEMINI_ENTERPRISE_APP/assistants/default_assistant/agents" \
   -d '{
     "displayName": "DISPLAY_NAME",
     "description": "DESCRIPTION",
@@ -11,7 +11,7 @@ curl -X POST \
         "tool_description": "TOOL_DESCRIPTION"
       },
       "provisioned_reasoning_engine": {
-        "reasoning_engine": "projects/PROJECT_ID/locations/AGENT_ENGINE_LOCATION/reasoningEngines/AGENT_ENGINE_ID"
+        "reasoning_engine": "projects/p-dev-gcp-syd-agentthon-s2gw-5/locations/AGENT_ENGINE_LOCATION/reasoningEngines/AGENT_ENGINE_ID"
       },
     }
   }'
